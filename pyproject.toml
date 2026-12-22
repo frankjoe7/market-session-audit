@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-session-audit"
+version = "0.1.0"
+description = "Dependency-free market data quality and point-in-time checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+market-session-audit = "market_session_audit.cli:main"
+[tool.setuptools.packages.find]
+include = ["market_session_audit*"]
