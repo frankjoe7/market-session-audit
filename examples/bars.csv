@@ -1,0 +1,4 @@
+market,symbol,date,open,high,low,close,volume,volume_unit,available_at
+XSHG,DEMO1,2026-12-24,10,11,9,10.5,1000,shares,2026-12-24T15:01:00+08:00
+XSHG,DEMO1,2026-12-25,10.5,12,10,11,1500,shares,2026-12-25T15:01:00+08:00
+XHKG,DEMO2,2026-12-24,20,21,19,20.2,2000,shares,2026-12-24T12:11:00+08:00
